@@ -1,2 +1,80 @@
 what i learned today ?
 today, i learned the fundamentals of data science ,including what data science is , the data science process the difference between data dcience and data analytics , the workflow of data scientist and roles and responability .i hav e also completed the installion and the setup of software tools that are required for data science .today i begin with pytho basics like variables strings data types built-in-function i practiced simple python codes and completed my exercies .
+CODE 
+#exercise 1
+#simple print function and variable exercise
+first_name='hiral'
+last_name='patel'
+country='india'
+city='pune'
+age=20
+year=2006
+is_married=False
+is_true=False
+is_light_on=True
+skills=['html','css','c++','c']
+print(first_name)
+print(last_name)
+print(country)
+print(city)
+print(year)
+print(age)
+print(is_married)
+print(is_true)
+print(is_light_on)
+print(skills)
+
+#exercise-2
+print(type(first_name)) #dfinding data type 
+print(len(first_name))  #calculate length
+print(len(first_name+last_name)) #add length of both
+num_one=5 #taking input from user 
+num_two=4 #taking input from user 
+print(num_one)
+print(num_two)
+add=num_one+num_two #addition
+print(add)
+sub=num_one-num_two #subtraction
+print(sub)
+mul=num_one*num_two #multiplication 
+print(mul)
+div=num_one/num_two #division
+print(div)
+mod=num_two/num_one #modulus
+print(mod)
+power=num_one**num_two #power
+print(power)
+f_div=5//4 #floor division
+print(f_div)
+r=30 #taking radius input from user
+a_circle=3.14*r*r  #area_of_circle
+print(a_circle)
+c_circle=2*3.14*r  #circumferance_of_circle 
+print(c_circle)
+OUTPUT
+PS D:\python_for_DS> & "C:/Users/Hiral patel/AppData/Local/Python/pythoncore-3.14-64/python.exe" d:/python_for_DS/variables.py
+hiral
+patel
+india
+pune
+2006
+20
+False
+False
+True
+['html', 'css', 'c++', 'c']
+<class 'str'>
+5
+10
+5
+4
+9
+1
+20
+1.25
+0.8
+625
+1
+2826.0
+188.4
+
